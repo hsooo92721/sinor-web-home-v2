@@ -5,7 +5,9 @@
 
  let items=[...document.querySelectorAll('.news-item')];
  const year=document.querySelector('#newsYear'),search=document.querySelector('#newsSearch'),count=document.querySelector('#newsCount'),pager=document.querySelector('#newsPagination'),empty=document.querySelector('#newsEmpty');
- const pageSize=8;let page=1,filtered=items;
+ // PC·태블릿 4열×3행(12개), 모바일(600px 이하) 2열×8행(16개)
+ const mobileNews=window.matchMedia('(max-width:600px)');let pageSize=mobileNews.matches?16:12;let page=1,filtered=items;
+ mobileNews.addEventListener('change',()=>{const first=(page-1)*pageSize;pageSize=mobileNews.matches?16:12;page=Math.floor(first/pageSize)+1;render();});
  function render(moveFocus=false){
   const pages=Math.ceil(filtered.length/pageSize);page=Math.max(1,Math.min(page,pages||1));items.forEach(item=>item.hidden=true);filtered.slice((page-1)*pageSize,page*pageSize).forEach(item=>item.hidden=false);
   count.textContent=filtered.length+'건';empty.hidden=filtered.length!==0;pager.replaceChildren();pager.hidden=pages<=1;

@@ -59,3 +59,22 @@ body.policy-page{background:#fafbfc;color:#20242b}.policy-header{height:88px;max
 @media(max-width:650px){.policy-document [data-toc]{scroll-margin-top:96px}}
 
 .policy-header .policy-brand{display:flex;align-items:center;gap:16px;text-decoration:none;color:#4e5968;white-space:nowrap}.policy-header .policy-brand>span{border-left:1px solid #d7dce4;padding-left:16px;font-size:19px;font-weight:600;line-height:1.5;letter-spacing:-.02em}@media(max-width:650px){.policy-header .policy-brand{gap:12px}.policy-header .policy-brand>span{font-size:17px;padding-left:12px}}
+
+/* 결혼중개업·CCTV 약관: 표, 목록, 절차도 */
+.policy-table-wrap{margin:14px 0 18px;overflow-x:auto;border:1px solid #e3e8ef;border-radius:12px}
+.policy-document table{width:100%;min-width:420px;border-collapse:collapse;font-size:14px;line-height:1.7;color:#566170}
+.policy-document th,.policy-document td{padding:12px 16px;border-bottom:1px solid #e8edf2;text-align:left;vertical-align:top}
+.policy-document th{background:#f4f7fa;color:#2f3a48;font-weight:700}
+.policy-document tr:last-child td{border-bottom:0}
+.policy-document th+th,.policy-document td+td{border-left:1px solid #e8edf2}
+.policy-document ul,.policy-document ol{margin:8px 0 14px;padding-left:20px;font-size:14px;line-height:1.95;color:#566170}
+.policy-figure{margin:16px 0 0;text-align:center}
+.policy-figure img{max-width:100%;height:auto;border:1px solid #e3e8ef;border-radius:12px;background:#fff}
+@media(max-width:650px){.policy-document th,.policy-document td{padding:10px 12px;font-size:13px}}
+/* 정책 12개: PC 왼쪽 메뉴가 화면 높이를 넘지 않게 */
+@media(min-width:1025px){
+ .policy-nav nav{gap:2px;margin:14px 0 24px}
+ .policy-nav>nav>a{padding:8px 14px}
+ .policy-nav{max-height:calc(100dvh - 140px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+ .policy-nav details nav{max-height:none;min-height:0;overflow:visible}
+}

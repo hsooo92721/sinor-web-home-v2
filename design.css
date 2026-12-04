@@ -79,6 +79,11 @@ body { min-width:0; }
 .service-banner strong { font-size:20px; font-weight:800; line-height:1.35; }
 .service-banner.meeting small,.service-banner.meeting strong,.service-banner.meeting .arrow { color:#555591; }
 .service-banner.match small,.service-banner.match strong,.service-banner.match .arrow { color:#a84a73; }
+.service-banner.web {
+  border-color:#ffdccf;
+  background:linear-gradient(-83.3deg,#ffe9df 0%,#fff4ee 98.381%);
+}
+.service-banner.web small,.service-banner.web strong,.service-banner.web .arrow { color:#b65a3e; }
 .column-section { width:260px; margin:0; }
 .section-head { margin:0 0 14px; gap:24px; min-height:20px; }
 .section-head h2 { font-size:20px; font-weight:700; line-height:1; letter-spacing:-.0145em; color:#273e56; }
@@ -219,3 +224,11 @@ body .app-footer .footer-secondary a.footer-privacy,body .app-footer .footer-sec
 
 .column-body em.home-column-category { padding: 0; background: transparent; font-style: normal; }
 .home-column-category .column-category-chip { background: #fffffff0; padding: 7px 12px; }
+.service-banner.web img.app-icon {
+  width:44px; height:44px; margin:0 8px 0 8px;
+  border-radius:11px; background:#fff;
+  transform:rotate(-12deg) translateY(-2px);
+  box-shadow:3px 6px 12px rgba(182,90,62,.22), 0 1px 2px rgba(182,90,62,.12);
+  transition:transform .25s ease;
+}
+.service-banner.web:hover img.app-icon { transform:rotate(-4deg) translateY(-4px) scale(1.05); }
